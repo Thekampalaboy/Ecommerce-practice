@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Kumbh sans , sans-serif;
+    font-size: 16px;
+    color: Dark grayish blue: hsl(219, 9%, 45%);
+}
+.navbar {
+    display:flex ;
+   flex-direction: row;
+   justify-content: baseline;
+    color: grey;
+}
+
+.container{
+max-width: 1110px;
+  margin: 90px auto;
+  display: flex;
+  align-items: center;
+  gap: 125px;
+}
+
+.logo {
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.product-gallery { flex: 1; }
+.product-details { flex: 1; }
+
+.main-img img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.thumbnails {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+}
+
+.thumb {
+  width: 20%;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.thumb.active {
+  border: 2px solid var(--orange);
+  background-color: white;
+}
+
+.thumb.active img {
+  opacity: 0.4;
+}
+.nav-left, .nav-links { display: flex; align-items: center; }
+.nav-links { list-style: none; margin-left: 50px; }
+.nav-links li a {
+  text-decoration: none;
+  color: var(--dark-grayish-blue);
+  margin-right: 30px;
+  padding-bottom: 45px;
+  transition: 0.3s;
+}
+
+.nav-right { display: flex; align-items: center; gap: 30px; }
+.avatar { width: 50px; cursor: pointer; border: 2px solid transparent; border-radius: 50%; }
+.avatar:hover { border-color: var(--orange); }
+
+.nav-links li a:hover { border-bottom: 4px solid ; color:Orange: hsl(26, 100%, 55%), color:Very dark blue: hsl(220, 13%, 13%); }
+
+/* Typography & Colors */
+h1 {
+  color: Very dark blue: hsl(220, 13%, 13%);
+  font-size: 44px;
+  line-height: 1.1;
+  margin: 20px 0 35px;
+}
+
+.brand {
+  color:Orange: hsl(26, 100%, 55%);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
